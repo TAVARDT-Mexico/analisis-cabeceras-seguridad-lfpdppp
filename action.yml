@@ -1,5 +1,5 @@
-name: "TAVARDT: HTTP Security & LFPDPPP Art. 19 Auditor"
-description: "Audita cabeceras HTTP de seguridad según la LFPDPPP Art. 19."
+name: "TAVARDT: Escáner de Cabeceras HTTP & LFPDPPP Art. 19"
+description: "Inspecciona cabeceras HTTP de seguridad, HSTS y CSP conforme al Art. 19 de la LFPDPPP en México."
 author: "TAVARDT"
 branding:
   icon: "shield"
