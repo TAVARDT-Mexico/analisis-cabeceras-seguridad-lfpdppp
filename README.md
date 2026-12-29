@@ -30,15 +30,15 @@ LFPDPPP (Art. 19: medidas de seguridad técnicas, administrativas y físicas) y 
 ## 2. Uso Rápido (CLI Sin Dependencias)
 
 ```bash
-python scanner.py https://ag.tavardt.com/mx/
-python scanner.py https://ag.tavardt.com/mx/ --markdown --strict
+python scanner.py https://su-sitio.com.mx
+python scanner.py https://su-sitio.com.mx --markdown --strict
 ```
 
 ```text
 ==============================================================
   TAVARDT: Auditor HTTP de Seguridad & LFPDPPP Art. 19
 ==============================================================
-  Objetivo: https://ag.tavardt.com/mx/
+  Objetivo: https://su-sitio.com.mx
   Puntuación:  [####################] 100/100 (Nota A+)
   Estado: CONFORME (>= 80)
 ==============================================================
@@ -58,7 +58,7 @@ jobs:
     steps:
       - uses: TAVARDT-Mexico/analisis-cabeceras-seguridad-lfpdppp@v1
         with:
-          target: https://ag.tavardt.com/mx/
+          target: https://su-sitio.com.mx
           strict: "true"
           format: "markdown"
 ```
@@ -100,7 +100,7 @@ Use la GitHub Action con `strict: "true"` para detener despliegues cuya puntuaci
 ## Enlaces Útiles
 
 * **Analizador Web Gratuito:** https://tools.tavardt.com/mx/analisis-cabeceras-seguridad/
-* **Portal Corporativo:** https://ag.tavardt.com/mx/
+* **Portal Corporativo:** https://su-sitio.com.mx
 * **Contacto Técnico:** https://ag.tavardt.com/mx/contacto/
 
 ***
